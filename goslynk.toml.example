@@ -1,0 +1,8 @@
+# Copy block [remote] vào C:\Program Files (x86)\Steam\goslynk.toml
+# Thay YOUR_USER và tên repo sau khi push GitHub.
+
+[remote]
+url_template = "https://raw.githubusercontent.com/YOUR_USER/goslynk-steam-metadata/main/{channel}/{component}/{sha256}.toml"
+
+# CDN (tùy chọn, thay block trên):
+# url_template = "https://cdn.jsdelivr.net/gh/YOUR_USER/goslynk-steam-metadata@main/{channel}/{component}/{sha256}.toml"

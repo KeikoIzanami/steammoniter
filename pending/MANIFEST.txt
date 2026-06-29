@@ -1,0 +1,8 @@
+# Build Steam: 1782533657 (stable, 2026-06-27 UTC per steam-monitor README)
+# Khi upstream publish, chạy scripts/sync-from-upstream để copy vào pattern/ và ipc/
+
+PATTERN_STEAMCLIENT_SHA=27eab06c1a9312ae6f436b99c9754c5181b99a7e0ac15cefd5a080678972b467
+PATTERN_STEAMUI_SHA=16a0c0317a4569fbc88bda2415e01611ebde7f50de56a9fe189b6a97d4b8d763
+IPC_STEAMCLIENT_SHA=27eab06c1a9312ae6f436b99c9754c5181b99a7e0ac15cefd5a080678972b467
+
+UPSTREAM_BASE=https://raw.githubusercontent.com/OpenSteam001/steam-monitor
